@@ -14,7 +14,7 @@
 
 Este repositório reúne materiais computacionais de apoio ao livro **Modelagem de Culturas Agrícolas em Python**: notebooks didáticos, dados usados nas análises e figuras com resultados e conceitos. A proposta é facilitar a exploração dos exemplos e o uso dos materiais em aula.
 
-> 📘 **Este é o repositório de análises e exemplos.** O manuscrito completo e o pacote `cropbook` não estão incluídos aqui.
+> 📘 **Este é o repositório de análises e exemplos.** O manuscrito e o pacote completo do livro não estão incluídos. A pasta `apoio/` traz somente as funções usadas pelos notebooks.
 
 ## 🚀 Abra os notebooks no Google Colab
 
@@ -37,6 +37,7 @@ Clique no ícone do Colab ao lado do capítulo. O notebook será aberto no naveg
 | [`dados/raw/`](dados/raw/) | Arquivos de entrada usados nas análises, agrupados por tema e fonte. |
 | [`dados/processed/`](dados/processed/) | Tabelas e resultados intermediários derivados dos dados de entrada. |
 | [`figuras/`](figuras/) | Figuras de apoio e resultados organizados por capítulo. |
+| [`apoio/`](apoio/) | Funções de modelos necessárias aos exemplos; não contém o pacote completo do livro. |
 
 ## 🧭 Como usar
 
@@ -47,7 +48,7 @@ Clique no ícone do Colab ao lado do capítulo. O notebook será aberto no naveg
 
 ### Dependências dos notebooks
 
-Todos os notebooks agora carregam o clima diretamente dos CSVs em `dados/raw/xavier/` para um `DataFrame`; tabelas e resultados preparados são lidos de `dados/processed/`. O repositório inclui uma célula inicial que localiza ou clona os dados no Colab. Algumas rotinas de modelagem ainda importam funções do pacote `cropbook`, que não está distribuído aqui: essas células de modelo só executam em um ambiente onde o pacote esteja instalado.
+Todos os notebooks agora carregam o clima diretamente dos CSVs em `dados/raw/xavier/` para um `DataFrame`; tabelas e resultados preparados são lidos de `dados/processed/`. O repositório inclui uma célula inicial que localiza ou clona os dados no Colab. As rotinas de modelo usadas nos exemplos estão em `apoio/`, sem importação do pacote completo do livro. Dependências externas específicas são verificadas e instaladas no notebook quando necessário. O capítulo 14 lê resultados DSSAT versionados; o capítulo 15 usa resultados APSIM salvos quando o executável não está instalado.
 
 ## 📊 Dados e reprodutibilidade
 
