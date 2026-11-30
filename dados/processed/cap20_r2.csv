@@ -1,0 +1,5 @@
+modelo,r2
+ridge,0.41
+floresta aleatória,0.25
+XGBoost,0.37
+XGBoost monotônico,0.42
