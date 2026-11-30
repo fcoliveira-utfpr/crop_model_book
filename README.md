@@ -47,7 +47,7 @@ Clique no ícone do Colab ao lado do capítulo. O notebook será aberto no naveg
 
 ### Dependências dos notebooks
 
-Os notebooks foram preparados junto ao livro e alguns usam funções do pacote `cropbook`, que não é distribuído neste repositório. O botão abre o notebook no Colab, mas, para executar células que importam `cropbook`, esse pacote precisa estar instalado no ambiente. Cada notebook indica essa dependência no início.
+Todos os notebooks agora carregam o clima diretamente dos CSVs em `dados/raw/xavier/` para um `DataFrame`; tabelas e resultados preparados são lidos de `dados/processed/`. O repositório inclui uma célula inicial que localiza ou clona os dados no Colab. Algumas rotinas de modelagem ainda importam funções do pacote `cropbook`, que não está distribuído aqui: essas células de modelo só executam em um ambiente onde o pacote esteja instalado.
 
 ## 📊 Dados e reprodutibilidade
 
