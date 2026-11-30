@@ -1,31 +1,58 @@
-# Análises e exemplos de modelos de culturas
+<div align="center">
 
-Este repositório reúne materiais complementares ao livro **Modelagem de Culturas Agrícolas em Python**. A ideia é deixar as análises, os exemplos computacionais, os dados utilizados e as figuras em um lugar fácil de consultar, reproduzir e aproveitar em aula.
+# 🌱 Modelagem de Culturas Agrícolas
 
-> Este repositório não contém o manuscrito completo do livro nem o pacote de software que acompanha sua implementação. Ele hospeda materiais de apoio: notebooks, dados e resultados gráficos.
+### Análises, dados e exemplos de modelos para acompanhar o livro
 
-## O que você encontra aqui
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/tree/main/notebooks)
+[![GitHub](https://img.shields.io/badge/GitHub-reposit%C3%B3rio-181717?logo=github)](https://github.com/fcoliveira-utfpr/crop_model_book)
+[![Python](https://img.shields.io/badge/Python-notebooks-3776AB?logo=python&logoColor=white)](notebooks/)
 
-- `notebooks/`: notebooks organizados por capítulo (`cap01.ipynb`, `cap02.ipynb`, ...). Eles mostram aplicações, comparações e exemplos de modelos.
-- `dados/raw/`: dados de entrada utilizados nas análises, agrupados por origem ou assunto (clima Xavier, IBGE, solos, economia e fenologia).
-- `dados/processed/`: tabelas e resultados intermediários já preparados para algumas análises. Quando possível, prefira refazer esses resultados a partir dos dados de entrada.
-- `figuras/`: figuras produzidas para ilustrar resultados e conceitos dos exemplos.
+![Agrometeorologia](https://img.shields.io/badge/Agrometeorologia-🌦️-2E8B57) ![Modelagem agrícola](https://img.shields.io/badge/Modelagem-🌱-6A9F58) ![Dados abertos](https://img.shields.io/badge/Dados-clim%C3%A1ticos-4C9BE8) ![Aprendizado de máquina](https://img.shields.io/badge/Machine%20Learning-🤖-8A63D2)
 
-## Como começar
+</div>
 
-1. Abra um notebook em `notebooks/` no Jupyter ou no Google Colab.
-2. Leia as primeiras células: elas indicam o tema, os dados e as bibliotecas utilizados.
-3. Os arquivos de entrada estão em `dados/raw/`; resultados intermediários ficam em `dados/processed/`.
-4. Salve novas figuras e tabelas em pastas próprias, sem substituir os dados de entrada.
+Este repositório reúne materiais computacionais de apoio ao livro **Modelagem de Culturas Agrícolas em Python**: notebooks didáticos, dados usados nas análises e figuras com resultados e conceitos. A proposta é facilitar a exploração dos exemplos e o uso dos materiais em aula.
 
-Os notebooks foram preparados no contexto do livro e alguns utilizam funções do pacote `cropbook`, que não faz parte deste repositório. Assim, este projeto funciona como acervo de análises e exemplos de apoio, e não como uma distribuição independente de todo o ambiente necessário para executar cada capítulo. As dependências específicas de cada exemplo devem ser consultadas no próprio notebook.
+> 📘 **Este é o repositório de análises e exemplos.** O manuscrito completo e o pacote `cropbook` não estão incluídos aqui.
 
-## Dados e reprodutibilidade
+## 🚀 Abra os notebooks no Google Colab
 
-Os dados foram copiados para que as análises tenham seus arquivos de entrada disponíveis junto aos notebooks, sem depender de caminhos locais da máquina do autor. Preserve os nomes e a organização dos arquivos ao atualizar os notebooks. Ao acrescentar uma nova fonte de dados, registre no notebook ou em um arquivo de documentação a origem, o período, as unidades e eventuais transformações aplicadas.
+Clique no ícone do Colab ao lado do capítulo. O notebook será aberto no navegador; para editar, salve uma cópia no seu Google Drive.
 
-Os arquivos em `dados/processed/` são derivados e podem depender de versões específicas dos métodos ou bibliotecas. Consulte as células do notebook correspondente antes de reutilizá-los.
+| Tema | Notebooks |
+|---|---|
+| **Fundamentos e dados** | [Cap. 01](notebooks/cap01.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap01.ipynb)<br>[Cap. 02](notebooks/cap02.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap02.ipynb)<br>[Cap. 03](notebooks/cap03.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap03.ipynb) |
+| **Processos da cultura** | [Cap. 04](notebooks/cap04.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap04.ipynb)<br>[Cap. 05](notebooks/cap05.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap05.ipynb)<br>[Cap. 06](notebooks/cap06.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap06.ipynb)<br>[Cap. 07](notebooks/cap07.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap07.ipynb)<br>[Cap. 08](notebooks/cap08.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap08.ipynb)<br>[Cap. 09](notebooks/cap09.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap09.ipynb) |
+| **Modelos de simulação** | [Cap. 10](notebooks/cap10.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap10.ipynb)<br>[Cap. 11](notebooks/cap11.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap11.ipynb)<br>[Cap. 12](notebooks/cap12.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap12.ipynb)<br>[Cap. 13](notebooks/cap13.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap13.ipynb)<br>[Cap. 14](notebooks/cap14.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap14.ipynb)<br>[Cap. 15](notebooks/cap15.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap15.ipynb) |
+| **Avaliação e incerteza** | [Cap. 16](notebooks/cap16.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap16.ipynb)<br>[Cap. 17](notebooks/cap17.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap17.ipynb)<br>[Cap. 18](notebooks/cap18.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap18.ipynb)<br>[Cap. 19](notebooks/cap19.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap19.ipynb) |
+| **Aprendizado de máquina e modelos híbridos** | [Cap. 20](notebooks/cap20.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap20.ipynb)<br>[Cap. 21](notebooks/cap21.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap21.ipynb)<br>[Cap. 22](notebooks/cap22.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap22.ipynb)<br>[Cap. 23](notebooks/cap23.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap23.ipynb)<br>[Cap. 24](notebooks/cap24.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap24.ipynb)<br>[Cap. 25](notebooks/cap25.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap25.ipynb)<br>[Cap. 26](notebooks/cap26.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap26.ipynb) |
+| **Aplicações e decisões** | [Cap. 27](notebooks/cap27.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap27.ipynb)<br>[Cap. 28](notebooks/cap28.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap28.ipynb)<br>[Cap. 29](notebooks/cap29.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fcoliveira-utfpr/crop_model_book/blob/main/notebooks/cap29.ipynb) |
 
-## Relação com o livro
+## 🗂️ O que há aqui
 
-O conteúdo aqui serve de apoio didático ao livro: permite inspecionar dados, acompanhar análises e explorar exemplos de modelos de culturas. Para o texto, os capítulos e o código completo que compõe o livro, consulte o repositório próprio do livro.
+| Pasta | Conteúdo |
+|---|---|
+| [`notebooks/`](notebooks/) | Notebooks organizados por capítulo, com análises e exemplos de modelos. |
+| [`dados/raw/`](dados/raw/) | Arquivos de entrada usados nas análises, agrupados por tema e fonte. |
+| [`dados/processed/`](dados/processed/) | Tabelas e resultados intermediários derivados dos dados de entrada. |
+| [`figuras/`](figuras/) | Figuras de apoio e resultados organizados por capítulo. |
+
+## 🧭 Como usar
+
+1. Escolha um capítulo na tabela e abra o notebook no Colab.
+2. Se quiser alterar o exemplo, salve uma cópia no seu Drive.
+3. Consulte os dados em `dados/raw/` e os resultados preparados em `dados/processed/`.
+4. Leia as células explicativas e confira as unidades e a origem dos dados antes de adaptar a análise.
+
+### Dependências dos notebooks
+
+Os notebooks foram preparados junto ao livro e alguns usam funções do pacote `cropbook`, que não é distribuído neste repositório. O botão abre o notebook no Colab, mas, para executar células que importam `cropbook`, esse pacote precisa estar instalado no ambiente. Cada notebook indica essa dependência no início.
+
+## 📊 Dados e reprodutibilidade
+
+Os dados de entrada foram incluídos para reduzir a dependência de caminhos locais. A pasta `processed/` guarda resultados derivados e pode refletir versões específicas de métodos ou bibliotecas. Ao reutilizar ou atualizar uma análise, registre a fonte, o período, as unidades e as transformações aplicadas.
+
+## 🌾 Sobre o projeto
+
+O material serve de suporte didático ao livro, com foco em análise de dados e exemplos de modelos de culturas agrícolas. Para explorar outros materiais de Agrometeorologia Aplicada com Python, visite o [repositório Agrometeorologia](https://github.com/fcoliveira-utfpr/agrometeorologia).
